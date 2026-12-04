@@ -1,0 +1,40 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareSourceCode",
+  "name": "ColonyCounter",
+  "description": "Quantification of colony formation (clonogenic) assays from flatbed scans of crystal violet stained 6-, 12-, 24- and 96-well plates: well detection, optical-density colony segmentation with explicit edge handling, a fillable plate map for any experimental layout, design-aware statistics (quasi-Poisson rate ratios with plate as a blocking factor where the layout allows) and a report with QC overlays.",
+  "identifier": "https://doi.org/10.5281/zenodo.23780010",
+  "codeRepository": "https://github.com/SpencerFrangou/ColonyCounter",
+  "issueTracker": "https://github.com/SpencerFrangou/ColonyCounter/issues",
+  "url": "https://spencerfrangou.github.io/ColonyCounter/",
+  "softwareHelp": "https://spencerfrangou.github.io/ColonyCounter/",
+  "readme": "https://github.com/SpencerFrangou/ColonyCounter#readme",
+  "license": "https://spdx.org/licenses/MIT",
+  "programmingLanguage": "Python",
+  "runtimePlatform": "Python 3.10+",
+  "operatingSystem": ["macOS", "Windows", "Linux"],
+  "applicationCategory": "Bioimage analysis",
+  "keywords": ["clonogenic assay", "colony formation assay", "colony counting", "crystal violet", "flatbed scanner", "multi-well plate", "image analysis", "optical density", "quasi-Poisson regression", "cancer biology"],
+  "dateCreated": "2026-10-29",
+  "datePublished": "2026-10-29",
+  "developmentStatus": "active",
+  "isPartOf": "https://bio.tools/colonycounter",
+  "softwareRequirements": ["numpy", "scipy", "scikit-image", "pandas", "statsmodels", "openpyxl", "matplotlib"],
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0008-1125-4053",
+      "givenName": "Spencer W.",
+      "familyName": "Frangou",
+      "affiliation": {
+        "@type": "Organization",
+        "@id": "https://ror.org/01pbdzh19",
+        "name": "Department of Cell and Cancer Biology, The University of Toledo"
+      }
+    }
+  ],
+  "maintainer": {"@id": "https://orcid.org/0009-0008-1125-4053"},
+  "funder": {"@type": "Organization", "@id": "https://ror.org/01pbdzh19", "name": "The University of Toledo"},
+  "relatedLink": ["https://bio.tools/colonycounter", "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/SpencerFrangou/ColonyCounter", "https://orcid.org/0009-0008-1125-4053"],
+  "referencePublication": "https://doi.org/10.5281/zenodo.23780010"
+}
