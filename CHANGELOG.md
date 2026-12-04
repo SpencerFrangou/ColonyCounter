@@ -31,6 +31,7 @@ input format or the command line.
 - `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, issue templates, `docs/statement_of_need.md`.
 
 ### Changed
+- CI: actions/checkout v5 and actions/setup-python v6 (Node 24 runners); Dependabot configured for monthly GitHub Actions updates.
 - `.gitignore` restored (it was skipped by the browser upload of 1.0.0).
 - `remove_small_objects` calls adapted to the scikit-image 0.26 API (`max_size`); behaviour unchanged,
   deprecation warning removed.
