@@ -9,6 +9,7 @@ input format or the command line.
 ## [Unreleased]
 
 ### Added
+- `validation/`: protocol, blinded scoring-sheet generator and agreement analysis (Lin's CCC, Bland-Altman limits, ICC between raters) for comparing the software with manual counts.
 - `codemeta.json` (CodeMeta 3.0) describing the software for Software Heritage and other aggregators.
 - `.zenodo.json` so that every GitHub release is archived on Zenodo with the full title, description, keywords, related identifiers, references and community; descriptive title in `CITATION.cff` to match the Zenodo record.
 - 12-, 24- and 96-well plates are detected and analysed; the plate geometry is selected from the
