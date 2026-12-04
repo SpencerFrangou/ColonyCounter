@@ -1,0 +1,35 @@
+{
+  "title": "ColonyCounter: quantification of colony formation (clonogenic) assays from flatbed scans of stained multi-well plates",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Frangou, Spencer W.",
+      "affiliation": "Department of Cell and Cancer Biology, College of Medicine and Life Sciences, The University of Toledo, Toledo, OH, USA",
+      "orcid": "0009-0008-1125-4053"
+    }
+  ],
+  "description": "<p><strong>ColonyCounter</strong> counts and measures crystal violet stained colonies in colony formation (clonogenic) assays from flatbed scanner images of 6-, 12-, 24- and 96-well plates, and runs the statistics for the comparison described in a plate map. It is written in Python and released under the MIT licence.</p><p><strong>What it does.</strong> ColonyCounter locates each well by fitting the bright rim ring, converts the stain to optical density against a per-well flat field so that integrated OD is proportional to dye mass, segments colonies with hysteresis thresholding and a watershed split, and applies an explicit edge rule derived from the radial density of segmented objects. For every well it reports colony number, stained area fraction, integrated OD per mm&sup2;, mean and median colony diameter, mean colony area and OD, and a full per-colony table. QC overlays of every well are written for every run.</p><p><strong>Statistics that match the layout.</strong> A fillable Excel plate map records which cell line and condition each well carries and which condition is the control. From that map ColonyCounter decides, for every comparison, whether plate can enter the model as a blocking factor, and states the confounding when it cannot. Colony number is modelled by a quasi-Poisson regression with the analysed area as offset; area and intensity by linear models on the log scale; primary endpoints are Holm-adjusted and secondary endpoints carry Benjamini-Hochberg q-values. Every decision is recorded in the report.</p><p><strong>Installation and use.</strong> A double-click launcher (macOS and Windows) creates the Python environment, writes the plate map and opens the report; the same code runs as the <code>colonycounter</code> command (<code>pip install colonycounter</code>) or as a Python package. Synthetic plates with known colony numbers are included for testing; the repository contains code and synthetic examples only, no research data. Developed in the Zhang Laboratory, Department of Cell and Cancer Biology, The University of Toledo.</p><p><strong>Links.</strong> Source code: <a href=\"https://github.com/SpencerFrangou/ColonyCounter\">github.com/SpencerFrangou/ColonyCounter</a> &middot; Documentation: <a href=\"https://spencerfrangou.github.io/ColonyCounter/\">spencerfrangou.github.io/ColonyCounter</a> &middot; Registry: <a href=\"https://bio.tools/colonycounter\">bio.tools/colonycounter</a></p><p><strong>How to cite.</strong> Frangou SW. ColonyCounter: quantification of colony formation (clonogenic) assays from flatbed scans of stained multi-well plates. Zenodo. <a href=\"https://doi.org/10.5281/zenodo.23780010\">https://doi.org/10.5281/zenodo.23780010</a> (concept DOI, resolves to the latest version).</p>",
+  "notes": "If you use this software, please cite it using the concept DOI 10.5281/zenodo.23780010 (all versions) or the version DOI shown on this page. A CITATION.cff file is included in the repository.",
+  "keywords": [
+    "clonogenic assay", "colony formation assay", "colony counting", "clonogenic survival",
+    "crystal violet", "flatbed scanner", "multi-well plate", "6-well plate", "image analysis",
+    "optical density", "quasi-Poisson regression", "cell survival", "cancer biology",
+    "radiation biology", "Python", "research software", "open source"
+  ],
+  "related_identifiers": [
+    {"identifier": "https://spencerfrangou.github.io/ColonyCounter/", "relation": "isDocumentedBy", "resource_type": "publication-other", "scheme": "url"},
+    {"identifier": "https://bio.tools/colonycounter", "relation": "isDescribedBy", "resource_type": "other", "scheme": "url"},
+    {"identifier": "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/SpencerFrangou/ColonyCounter", "relation": "isIdenticalTo", "resource_type": "software", "scheme": "url"}
+  ],
+  "references": [
+    "Franken NAP, Rodermond HM, Stap J, Haveman J, van Bree C. Clonogenic assay of cells in vitro. Nature Protocols 2006;1:2315-2319. doi:10.1038/nprot.2006.339",
+    "Guzmán C, Bagga M, Kaur A, Westermarck J, Abankwa D. ColonyArea: an ImageJ plugin to automatically quantify colony formation in clonogenic assays. PLoS One 2014;9:e92444. doi:10.1371/journal.pone.0092444",
+    "Geissmann Q. OpenCFU, a new free and open-source software to count cell colonies and other circular objects. PLoS One 2013;8:e54072. doi:10.1371/journal.pone.0054072",
+    "Braselmann H, Michna A, Heß J, Unger K. CFAssay: statistical analysis of the colony formation assay. Radiation Oncology 2015;10:223. doi:10.1186/s13014-015-0529-y",
+    "Stirling DR, Swain-Bowden MJ, Lucas AM, Carpenter AE, Cimini BA, Goodman A. CellProfiler 4: improvements in speed, utility and usability. BMC Bioinformatics 2021;22:433. doi:10.1186/s12859-021-04344-9"
+  ],
+  "communities": [{"identifier": "bioinformatics"}]
+}

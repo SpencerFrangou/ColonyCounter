@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: ColonyCounter
+title: "ColonyCounter: quantification of colony formation (clonogenic) assays from flatbed scans of stained multi-well plates"
 abstract: >-
   Quantification of colony formation (clonogenic) assays from flatbed scans of crystal
   violet stained multi-well plates: well detection, optical-density based colony

@@ -9,6 +9,7 @@ input format or the command line.
 ## [Unreleased]
 
 ### Added
+- `.zenodo.json` so that every GitHub release is archived on Zenodo with the full title, description, keywords, related identifiers, references and community; descriptive title in `CITATION.cff` to match the Zenodo record.
 - 12-, 24- and 96-well plates are detected and analysed; the plate geometry is selected from the
   `plate_format` setting of the plate map (`PLATE_FORMATS` in `cfa_pipeline.py`). Verified on synthetic
   plates; not yet checked on real scans of these formats.
