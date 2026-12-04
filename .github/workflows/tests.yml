@@ -45,7 +45,7 @@ jobs:
         run: |
           python examples/make_synthetic_plates.py --out synthetic --seed 7
           python colonycounter/cfa_run.py synthetic/PlateMap.xlsx --out synthetic/Results
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: synthetic-report
