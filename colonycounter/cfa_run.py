@@ -2,13 +2,13 @@
 
     python cfa_run.py PlateMap.xlsx --out Results
 
-Reads the plate map (see cfa_platemap.py), validates it, analyses every labelled well, and for each
+Reads the plate map (see cfa_platemap.py), validates it, analyzes every labeled well, and for each
 comparison chooses the statistical model from the layout it finds:
   * blocked        treatment and control share plates          -> plate entered as a fixed blocking factor
   * partly blocked only some plates carry both                 -> plate factor, note on partial blocking
   * confounded     no plate carries both (one condition/plate) -> no plate term; confounding flagged
   * n < 3 wells in either group                                -> estimates only, no p-values
-Count metrics: quasi-Poisson GLM with log(analysed area) offset -> rate ratio. Ratio metrics: OLS on log -> fold.
+Count metrics: quasi-Poisson GLM with log(analyzed area) offset -> rate ratio. Ratio metrics: OLS on log -> fold.
 Linear metrics: OLS -> difference. Primary endpoints (colony number, stained area) Holm-adjusted per line;
 secondary endpoints BH-adjusted per line. Games-Howell / Welch t, Mann-Whitney, Hedges g also reported.
 Outputs: per_well_metrics.csv, colonies.csv, well_geometry.csv, statistics_contrasts.csv, statistics_design.csv,
@@ -67,7 +67,7 @@ def analyse_all(W, settings, out):
         y0, y1 = max(int(min(ys) - 1.3 * R), 0), int(max(ys) + 1.3 * R); x0, x1 = max(int(min(xs) - 1.3 * R), 0), int(max(xs) + 1.3 * R)
         cv2.imwrite(f"{out}/QC_overlays/{plate}_overlay.jpg", ov[y0:y1, x0:x1], [cv2.IMWRITE_JPEG_QUALITY, 85])
         geo.append(pd.DataFrame(wells).assign(plate=plate, px_per_mm=info["px_per_mm"]))
-        print(f"{plate}: {len(g)} wells analysed, {info['px_per_mm']:.2f} px/mm")
+        print(f"{plate}: {len(g)} wells analyzed, {info['px_per_mm']:.2f} px/mm")
     C = pd.concat(Cs, ignore_index=True); P = pd.DataFrame(Ws); G = pd.concat(geo, ignore_index=True)
     C.to_csv(f"{out}/colonies.csv", index=False); P.to_csv(f"{out}/per_well_metrics.csv", index=False); G.to_csv(f"{out}/well_geometry.csv", index=False)
     return C, P
@@ -210,13 +210,13 @@ def report(P, R, D, settings, out, platemap):
     cols = ["comparison", "line", "metric", "design", "model", "estimate_type", "estimate", "ci_low", "ci_high", "p_model", "p_adj", "adjustment", "p_welch", "p_mannwhitney", "rank_test_recommended", "hedges_g"]
     h = [f"<html><head><meta charset='utf-8'><title>Colony formation analysis report</title><style>body{{font-family:Helvetica,Arial,sans-serif;font-size:13px;margin:30px}}table{{border-collapse:collapse}}td,th{{border:1px solid #ccc;padding:3px 6px;text-align:right}}th{{background:#eee}}td:first-child,th:first-child{{text-align:left}}img{{max-width:900px;display:block;margin:6px 0 18px}}h2{{margin-top:30px}}</style></head><body>",
          f"<h1>Colony formation analysis report</h1><p>ColonyCounter {__version__} &middot; plate map: {os.path.basename(platemap)} &middot; run {datetime.datetime.now():%Y-%m-%d %H:%M} &middot; settings: " + ", ".join(f"{k} = {v}" for k, v in settings.items()) + "</p>",
-         "<h2>1. Design decisions</h2><p>How each comparison was analysed, decided from the plate layout.</p>", D.to_html(index=False, border=0),
+         "<h2>1. Design decisions</h2><p>How each comparison was analyzed, decided from the plate layout.</p>", D.to_html(index=False, border=0),
          "<h2>2. Summary per condition</h2>", summ.to_html(index=False, border=0),
          "<h2>3. Statistics</h2><p>Primary endpoints (colony number, stained area fraction) are Holm-adjusted within each cell line; secondary endpoints carry Benjamini-Hochberg q-values. Where the residual Shapiro-Wilk p is below 0.01 the rank-based Mann-Whitney p is the safer one to quote.</p>",
          R[cols].round(4).to_html(index=False, border=0)]
     for line in P.line.unique():
         h.append(f"<h2>Figure: {line}</h2><img src='{img(f'{out}/Figure_{line}.png')}'>")
-    h.append("<h2>QC overlays</h2><p>Blue = fitted rim; red = analysed disk; green = counted colonies; label = cell line and condition from the plate map. Check every well.</p>")
+    h.append("<h2>QC overlays</h2><p>Blue = fitted rim; red = analyzed disk; green = counted colonies; label = cell line and condition from the plate map. Check every well.</p>")
     for p in sorted(os.listdir(f"{out}/QC_overlays")): h.append(f"<h3>{p}</h3><img src='{img(f'{out}/QC_overlays/{p}')}'>")
     h.append("</body></html>"); open(f"{out}/report.html", "w").write("\n".join(h))
 

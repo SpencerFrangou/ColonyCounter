@@ -5,7 +5,7 @@ the standard functional read-out for cell survival after a genetic perturbation,
 is still, in most laboratories, a manual count of crystal violet stained colonies, or a count obtained with an
 ImageJ macro that is written for one plate type and one scanner and is rarely shared. Manual counting is slow,
 differs between people and days, ignores colony size and stain mass, and cannot use the edge of the well, where
-meniscus and wall artefacts accumulate. Existing automated tools address parts of the problem: ColonyArea
+meniscus and wall artifacts accumulate. Existing automated tools address parts of the problem: ColonyArea
 (Guzmán et al. 2014) measures stained area in ImageJ but not colony number; OpenCFU and CellProfiler count
 colonies in single images but leave well detection, edge handling, plate layout and statistics to the user;
 CFAssay (Braselmann et al. 2015) provides the statistics but takes counts as input. None of them goes from a
@@ -23,7 +23,7 @@ The second half of the problem is that the statistics must match the layout. A f
 which cell line and condition each well carries and which condition is the control. From that map ColonyCounter
 decides, for every comparison, whether plate can be entered as a blocking factor (both conditions on every plate),
 only partly, or not at all (one condition per plate, in which case the confounding is stated in the report). Colony
-number is modelled by a quasi-Poisson regression with the analysed area as offset, yielding a rate ratio with a
+number is modeled by a quasi-Poisson regression with the analyzed area as offset, yielding a rate ratio with a
 confidence interval; area and intensity by linear models on the log scale; primary endpoints are Holm-adjusted and
 secondary endpoints carry Benjamini-Hochberg q-values. The report records every decision, so a reader can see not
 only the p-value but the model behind it.

@@ -1,13 +1,13 @@
 """Colony formation assay quantification from flatbed scans of crystal-violet stained plates.
 
 Pipeline (parameters established on 300 dpi validation scans of crystal violet stained 6-well plates):
-  1. Stained-field mask from the crystal-violet colour index (R+B)/2 - G, Otsu threshold.
+  1. Stained-field mask from the crystal-violet color index (R+B)/2 - G, Otsu threshold.
   2. Plate orientation and well lattice (n_rows x n_cols) from the mask extent; lattice fit.
   3. Per-well rim-ring refinement: ray-cast the bright rim ring, robust circle fit, shared radius.
   4. Optical density OD = log10(I_bg / I_green) with per-well flat-field (61 px median).
   5. Segmentation: hysteresis threshold (high = T, low = 0.6 T) on OD, T either per-well Otsu
      or a fixed experiment-wide value; distance-transform watershed to split touching colonies.
-  6. Edge handling: analysed disk r <= RIM * R (0.88); colonies counted by centroid inside the disk
+  6. Edge handling: analyzed disk r <= RIM * R (0.88); colonies counted by centroid inside the disk
      (unbiased counting); size/intensity measured on colonies fully inside the disk; objects with
      centroid in the 0.80-0.88 R band must have circularity >= 0.5.
   7. Per-colony and per-well metrics, QC overlay.

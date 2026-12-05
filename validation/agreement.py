@@ -123,7 +123,7 @@ def main():
     if len(worst):
         lines += ["## Wells differing by more than 20%", "", "| plate | well | software | manual mean | difference (%) |", "|---|---|---|---|---|"]
         lines += [f"| {w.plate} | {w.well} | {w.software:.1f} | {w.manual_mean:.1f} | {w.pct_diff:+.0f} |" for w in worst.itertuples()]
-        lines += ["", "Check the QC overlay of each and record the cause (merged colonies, wall artefact, faint colonies, debris).", ""]
+        lines += ["", "Check the QC overlay of each and record the cause (merged colonies, wall artifact, faint colonies, debris).", ""]
     para = (f"Validation against manual counting. On {len(M)} wells from {M.plate.nunique()} plates, colony numbers from ColonyCounter "
             f"agreed with the mean of two blinded manual counts with a concordance correlation coefficient of {rho:.2f} "
             f"(95% CI {lo:.2f} to {hi:.2f}), a bias of {ba['bias']:+.1f} colonies and 95% limits of agreement of {ba['loa'][0]:+.1f} to "

@@ -14,7 +14,7 @@ samples.csv columns:
 Design handled: any number of conditions per line (2 ... n). Contrasts are condition-vs-reference
 by default (many-to-one); --all-pairs tests every pair. Primary endpoints (colony number, stained
 area fraction): Holm within the primary family per line. Secondary endpoints: Benjamini-Hochberg
-q-values per line. Count metrics: quasi-Poisson GLM with log(analysed area) offset -> rate ratios.
+q-values per line. Count metrics: quasi-Poisson GLM with log(analyzed area) offset -> rate ratios.
 Ratio metrics: OLS on log scale -> fold changes. Linear metrics: OLS -> differences.
 Post hoc: Games-Howell; effect size: Hedges' g with bootstrap CI.
 """
@@ -174,7 +174,7 @@ def pub_figure(P, C, line, conds, ref, R, out_prefix, all_pairs=False):
     # legend text
     prim = R[R.family == "primary"]; sec = R[R.family == "secondary"]
     leg = [f"Figure. Colony formation of {line} cells ({', '.join(short[c] for c in conds)}; reference = {short[ref]}).",
-           f"(A) Colony number per well (whole-well equivalent, colonies counted within the central 0.88 R disk scaled to 950 mm2). (B) Stained area fraction. (C) Integrated optical density per mm2. (D) Mean colony equivalent diameter (colonies fully inside the analysed disk). Points are individual wells (n = 6 per condition, one plate per condition); bars show mean ± SD. (E) Cumulative distribution of colony diameter, colonies pooled across wells (descriptive). (F) Effect estimates with 95% CI: rate ratios from a quasi-Poisson GLM with log(analysed area) offset for colony number, fold changes from linear models on the log scale for area and intensity metrics.",
+           f"(A) Colony number per well (whole-well equivalent, colonies counted within the central 0.88 R disk scaled to 950 mm2). (B) Stained area fraction. (C) Integrated optical density per mm2. (D) Mean colony equivalent diameter (colonies fully inside the analyzed disk). Points are individual wells (n = 6 per condition, one plate per condition); bars show mean ± SD. (E) Cumulative distribution of colony diameter, colonies pooled across wells (descriptive). (F) Effect estimates with 95% CI: rate ratios from a quasi-Poisson GLM with log(analyzed area) offset for colony number, fold changes from linear models on the log scale for area and intensity metrics.",
            f"Significance markers in A-D refer to each condition versus {short[ref]}: primary endpoints (A, B) Holm-adjusted p within the primary family ({len(prim)} tests); secondary endpoints (C, D) Benjamini-Hochberg FDR q ({len(sec)} tests). *** p or q < 0.001; ** < 0.01; * < 0.05; ns, not significant. Games-Howell post hoc p-values and Hedges' g with bootstrap 95% CI are given in the statistics table.",
            "Images: crystal violet stained 6-well plates scanned at 300 dpi; OD = log10(I_background / I_green); fixed segmentation threshold 0.10 OD; well rims fitted per well; outer 12% of the well radius excluded."]
     open(out_prefix + "_legend.txt", "w").write("\n\n".join(leg))

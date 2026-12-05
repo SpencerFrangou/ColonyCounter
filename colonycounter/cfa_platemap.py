@@ -22,7 +22,7 @@ from openpyxl.utils import get_column_letter
 FORMATS = {6: (2, 3), 12: (3, 4), 24: (4, 6), 96: (8, 12)}
 IMG_EXT = (".jpg", ".jpeg", ".png", ".tif", ".tiff")
 DEFAULT_SETTINGS = [("threshold_od", 0.10, "segmentation threshold (OD); 0.06 x 0.6 hysteresis low is derived from it"),
-                    ("rim_fraction", 0.88, "fraction of the fitted rim radius analysed (outer band excluded)"),
+                    ("rim_fraction", 0.88, "fraction of the fitted rim radius analyzed (outer band excluded)"),
                     ("min_diam_mm", 0.15, "smallest object kept (mm equivalent diameter)"),
                     ("plate_format", 6, "wells per plate: 6, 12, 24 or 96"),
                     ("growth_area_mm2", 950, "nominal growth area per well (mm2) used for whole-well equivalents; 950 / 380 / 190 / 32 for 6 / 12 / 24 / 96 wells"),
@@ -93,8 +93,8 @@ def read_platemap(path):
 
 def validate(W, controls, comps):
     problems = []
-    if W.empty: problems.append("no wells labelled in PlateMap")
-    if W.line.isna().any(): problems.append("some labelled wells have no cell line (fill 'Cell line' for the plate or use Line:Condition)")
+    if W.empty: problems.append("no wells labeled in PlateMap")
+    if W.line.isna().any(): problems.append("some labeled wells have no cell line (fill 'Cell line' for the plate or use Line:Condition)")
     for p, g in W.groupby("plate"):
         if not os.path.exists(g.path.iloc[0]): problems.append(f"image not found: {g.path.iloc[0]}")
     dup = W.duplicated(["plate", "well"]);

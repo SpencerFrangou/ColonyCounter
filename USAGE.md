@@ -19,7 +19,7 @@ FIRST RUN ON A FOLDER OF SCANS
   For a blank map to fill in by hand, run  python colonycounter/cfa_platemap.py template <folder> --blank 12
 
 SECOND RUN ON THE SAME FOLDER (and every run after that)
-  Double-click Run_ColonyCounter.command again, choose the same folder. It checks the plate map, analyses every plate
+  Double-click Run_ColonyCounter.command again, choose the same folder. It checks the plate map, analyzes every plate
   into Results_<date_time>/ inside that folder, and opens report.html. The Results folder also holds
   per_well_metrics.csv, colonies.csv, statistics_contrasts.csv, statistics_design.csv, Figure_<line>.png/svg/pdf,
   QC_overlays/, run_log.txt, the plate map used and the code used. Re-running never overwrites an earlier run.

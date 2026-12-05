@@ -31,7 +31,7 @@ statistics can also be opened as issues (label `question`). Expect a reply withi
 4. Keep the analysis deterministic: no randomness without a fixed seed, no network access, no research
    data in the repository. The synthetic generator in `examples/` is the place for test images.
 5. Add or update a test for the change, add a line under `Unreleased` in `CHANGELOG.md`, and update
-   `USAGE.md` or `docs/methods.md` if the behaviour or a parameter changed.
+   `USAGE.md` or `docs/methods.md` if the behavior or a parameter changed.
 6. Open a pull request. The GitHub Actions workflow runs the test suite on Linux, macOS and Windows.
 
 A change that alters results for existing data (a default threshold, the edge rule, the statistical model)
@@ -44,6 +44,6 @@ The code is written as compact scripts that are also importable. Follow the exis
 are editing, keep functions small, prefer explicit parameters over hidden state, and document any empirical
 constant with how it was derived (see `docs/methods.md` for the two existing ones).
 
-## Licence
+## License
 
-By contributing you agree that your contribution is licensed under the MIT licence of this repository.
+By contributing you agree that your contribution is licensed under the MIT license of this repository.

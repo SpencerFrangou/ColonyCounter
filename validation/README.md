@@ -10,11 +10,11 @@ README, the archived record and any manuscript that uses the software.
 For each well, two quantities:
 
 - the software's whole-well colony estimate `whole_well_equiv` from
-  `per_well_metrics.csv` (colonies counted by centroid inside the analysed region, scaled
+  `per_well_metrics.csv` (colonies counted by centroid inside the analyzed region, scaled
   to the whole growth surface);
 - the mean of two independent manual counts of the whole well.
 
-Agreement is summarised by Lin's concordance correlation coefficient, Pearson's r, the
+Agreement is summarized by Lin's concordance correlation coefficient, Pearson's r, the
 mean difference (bias) and the 95% limits of agreement on the raw and the log scale
 (Bland and Altman), and the proportion of wells within 10% and 20% of the manual mean.
 Inter-rater agreement between the two manual counts is reported with the same
@@ -23,7 +23,7 @@ reference method itself.
 
 ## Protocol
 
-1. **Plates.** Use every plate that has already been analysed with the software, and
+1. **Plates.** Use every plate that has already been analyzed with the software, and
    add plates in other formats (12-, 24-, 96-well) if any stained plates exist. A minimum
    of 30 wells spanning low to high colony numbers gives usable limits of agreement; 60 or
    more is better. Record plate, well, cell line and condition exactly as in
@@ -36,7 +36,7 @@ reference method itself.
    of it, every colony in the whole well, including colonies touching the wall. The usual
    convention applies: a colony is a discrete cluster of at least 50 cells; at 300 dpi a
    50-cell colony is about 0.3 mm across. Two colonies that touch are counted as two if
-   each has its own centre of density. Raters enter the count and, optionally, a note
+   each has its own center of density. Raters enter the count and, optionally, a note
    (for example "confluent", "debris", "uneven staining"). Time per well is recorded by
    the sheet's timestamp column if the rater fills it, which gives a figure for the
    manual effort the software replaces.
@@ -50,9 +50,9 @@ reference method itself.
 6. **Reporting.** Copy the summary paragraph into the README validation section and the
    Zenodo description. Keep the filled sheets and the per-well table with the project;
    they are the record. Wells that disagree by more than 20% are listed in the summary;
-   look at the QC overlay for each, note the cause (merged colonies, wall artefact,
+   look at the QC overlay for each, note the cause (merged colonies, wall artifact,
    faint colonies below the OD threshold, debris) and, if it points to a fixable
-   behaviour, open a GitHub issue.
+   behavior, open a GitHub issue.
 
 ## Scripts
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Blinded scoring sheets for manual colony counts.
 
-Reads the plate map, lists every labelled well, and writes one workbook per rater with
+Reads the plate map, lists every labeled well, and writes one workbook per rater with
 the wells in an independent random order and without cell line or condition, plus a key
 file that maps each sheet row back to plate and well. Raters never see the key, each
 other's sheet, or the software output.
@@ -25,7 +25,7 @@ def main():
     ap.add_argument("--seed", type=int, default=1)
     a = ap.parse_args()
     W, _, _, settings = read_platemap(a.platemap)
-    if W.empty: sys.exit("no labelled wells in the plate map")
+    if W.empty: sys.exit("no labeled wells in the plate map")
     os.makedirs(a.out, exist_ok=True)
     rng = np.random.default_rng(a.seed)
     head = Font(bold=True); fill = PatternFill("solid", fgColor="E8F0FE")

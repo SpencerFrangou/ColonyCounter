@@ -102,14 +102,14 @@
     <div class="steps">
       <div class="mrow"><div class="num">1</div><div>
         <h3>Well detection</h3>
-        <p>Wells are found from a crystal violet colour index, placed on the plate lattice and refined
+        <p>Wells are found from a crystal violet color index, placed on the plate lattice and refined
         by fitting the bright rim ring of each well; the pixel scale comes from the file's DPI and is
         checked against the well pitch.</p></div></div>
       <div class="mrow"><div class="num">2</div><div>
         <h3>Optical density and segmentation</h3>
         <p>The green channel is converted to OD so that integrated OD is proportional to dye mass.
         Colonies are segmented by hysteresis thresholding and a watershed split; only the central 88%
-        of the well radius is analysed, colonies are counted by centroid and sized when fully inside.</p></div></div>
+        of the well radius is analyzed, colonies are counted by centroid and sized when fully inside.</p></div></div>
       <div class="mrow"><div class="num">3</div><div>
         <h3>Plate map</h3>
         <p>Type the condition into each well of <code>PlateMap.xlsx</code>, name the control per cell
@@ -118,7 +118,7 @@
       <div class="mrow"><div class="num">4</div><div>
         <h3>Design-aware statistics</h3>
         <p>Plate enters the model as a blocking factor when the layout allows it, and the report states
-        when it does not. Colony number is modelled by a quasi-Poisson GLM with the analysed area as
+        when it does not. Colony number is modeled by a quasi-Poisson GLM with the analyzed area as
         offset; area and intensity by linear models on the log scale; primary endpoints are
         Holm-adjusted, secondary endpoints carry Benjamini-Hochberg q-values.</p></div></div>
     </div>
@@ -136,10 +136,10 @@
         intensity) with 95% confidence interval, adjusted p-values, Games-Howell or Welch p,
         Mann-Whitney p, and Hedges' g with a bootstrap interval.</p></div>
       <div class="card"><h3>Quality control</h3><p>Overlays of every well with detected colonies
-        and the analysed region, so every number can be checked against the image it came from.</p></div>
+        and the analyzed region, so every number can be checked against the image it came from.</p></div>
       <div class="card"><h3>Provenance</h3><p>Every results folder contains <code>run_info.json</code>
         with the versions of ColonyCounter and of every dependency that produced it, and
-        <code>statistics_design.csv</code> with every modelling decision.</p></div>
+        <code>statistics_design.csv</code> with every modeling decision.</p></div>
     </div>
   </div>
 </section>
@@ -153,7 +153,7 @@
         <h3>Double-click launcher</h3>
         <p>Download the repository, then open <code>Run_ColonyCounter.command</code> (macOS) or
         <code>Run_ColonyCounter.bat</code> (Windows). It creates its own Python environment, installs
-        what it needs, writes the plate map on the first run and analyses the plates on the next.</p></div></div>
+        what it needs, writes the plate map on the first run and analyzes the plates on the next.</p></div></div>
       <div class="mrow"><div class="num">B</div><div>
         <h3>pip</h3>
         <p><code>pip install colonycounter</code> (from the first PyPI release, version 1.1.0 onwards)

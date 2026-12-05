@@ -12,7 +12,7 @@ input format or the command line.
 - `validation/`: protocol, blinded scoring-sheet generator and agreement analysis (Lin's CCC, Bland-Altman limits, ICC between raters) for comparing the software with manual counts.
 - `codemeta.json` (CodeMeta 3.0) describing the software for Software Heritage and other aggregators.
 - `.zenodo.json` so that every GitHub release is archived on Zenodo with the full title, description, keywords, related identifiers, references and community; descriptive title in `CITATION.cff` to match the Zenodo record.
-- 12-, 24- and 96-well plates are detected and analysed; the plate geometry is selected from the
+- 12-, 24- and 96-well plates are detected and analyzed; the plate geometry is selected from the
   `plate_format` setting of the plate map (`PLATE_FORMATS` in `cfa_pipeline.py`). Verified on synthetic
   plates; not yet checked on real scans of these formats.
 - `make_synthetic_plates.py --format 6|12|24|96 --n-control N --n-treated N`.
@@ -33,7 +33,7 @@ input format or the command line.
 ### Changed
 - CI: actions/checkout v5 and actions/setup-python v6 (Node 24 runners); Dependabot configured for monthly GitHub Actions updates.
 - `.gitignore` restored (it was skipped by the browser upload of 1.0.0).
-- `remove_small_objects` calls adapted to the scikit-image 0.26 API (`max_size`); behaviour unchanged,
+- `remove_small_objects` calls adapted to the scikit-image 0.26 API (`max_size`); behavior unchanged,
   deprecation warning removed.
 - The plate-map template writes the nominal growth area that matches the chosen plate format.
 

@@ -12,7 +12,7 @@ def test_other_formats_are_detected_and_counted(fmt):
     P = pd.read_csv(f"{out}/Results/per_well_metrics.csv")
     for name, counts in truth.items():
         g = P[P.plate == f"synthetic_{name}"]
-        assert len(g) == fmt, f"{len(g)} of {fmt} wells analysed on {name}"
+        assert len(g) == fmt, f"{len(g)} of {fmt} wells analyzed on {name}"
         assert abs(g.whole_well_equiv.sum() - sum(counts)) / sum(counts) < 0.2
     R = pd.read_csv(f"{out}/Results/statistics_contrasts.csv"); rr = R[R.metric == "Colony number"].estimate.iloc[0]
     assert 0.35 < rr < 0.7
