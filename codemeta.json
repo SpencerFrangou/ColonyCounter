@@ -17,6 +17,8 @@
   "keywords": ["clonogenic assay", "colony formation assay", "colony counting", "crystal violet", "flatbed scanner", "multi-well plate", "image analysis", "optical density", "quasi-Poisson regression", "cancer biology"],
   "dateCreated": "2026-10-29",
   "datePublished": "2026-10-29",
+  "dateModified": "2026-12-10",
+  "version": "1.1.0",
   "developmentStatus": "active",
   "isPartOf": "https://bio.tools/colonycounter",
   "softwareRequirements": ["numpy", "scipy", "scikit-image", "pandas", "statsmodels", "openpyxl", "matplotlib"],

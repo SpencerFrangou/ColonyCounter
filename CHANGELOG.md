@@ -8,6 +8,10 @@ input format or the command line.
 
 ## [Unreleased]
 
+Nothing yet.
+
+## [1.1.0] - 2026-12-10
+
 ### Added
 - `validation/`: protocol, blinded scoring-sheet generator and agreement analysis (Lin's CCC, Bland-Altman limits, ICC between raters) for comparing the software with manual counts.
 - `codemeta.json` (CodeMeta 3.0) describing the software for Software Heritage and other aggregators.
@@ -49,5 +53,6 @@ fillable plate map, design-aware statistics (quasi-Poisson rate ratios, log-scal
 Benjamini-Hochberg adjustment), publication figures, HTML report, one-click launchers for macOS and
 Windows, synthetic example and end-to-end test. Archived at Zenodo, DOI 10.5281/zenodo.23780011.
 
-[Unreleased]: https://github.com/SpencerFrangou/ColonyCounter/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/SpencerFrangou/ColonyCounter/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/SpencerFrangou/ColonyCounter/releases/tag/v1.1.0
 [1.0.0]: https://github.com/SpencerFrangou/ColonyCounter/releases/tag/v1.0.0

@@ -8,4 +8,4 @@ The modules are written as scripts that can also be imported:
   cfa_analysis   figure style and statistics helpers
   cli            the `colonycounter` command (template, check, run, calibrate, version)
 """
-__version__ = "1.1.0.dev0"
+__version__ = "1.1.0"
