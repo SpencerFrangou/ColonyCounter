@@ -93,9 +93,10 @@ Bug reports, questions and feature requests go to the [issue tracker](https://gi
 
 If you use ColonyCounter, please cite the archived release:
 
-Frangou, S. W. (2026). ColonyCounter (v1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.23780010
+Frangou, S. W. (2026). ColonyCounter: quantification of colony formation (clonogenic) assays from flatbed scans of stained multi-well plates (v1.1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.23780010
 
-`CITATION.cff` carries the same reference in machine-readable form (GitHub's "Cite this repository" button gives APA and
+The DOI above represents all versions and resolves to the latest; the DOI of version 1.1.0 itself is
+10.5281/zenodo.25065170 (version 1.0.0: 10.5281/zenodo.23780011). `CITATION.cff` carries the same reference in machine-readable form (GitHub's "Cite this repository" button gives APA and
 BibTeX). The tool is registered at [bio.tools/colonycounter](https://bio.tools/colonycounter).
 
 ## Author

@@ -34,7 +34,7 @@ test = ["pytest>=8"]
 
 [project.urls]
 Homepage = "https://github.com/SpencerFrangou/ColonyCounter"
-Documentation = "https://github.com/SpencerFrangou/ColonyCounter/blob/main/USAGE.md"
+Documentation = "https://spencerfrangou.github.io/ColonyCounter/"
 Repository = "https://github.com/SpencerFrangou/ColonyCounter"
 "Issue tracker" = "https://github.com/SpencerFrangou/ColonyCounter/issues"
 Archive = "https://doi.org/10.5281/zenodo.23780010"
