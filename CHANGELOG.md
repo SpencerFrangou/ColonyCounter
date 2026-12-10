@@ -12,6 +12,8 @@ Nothing yet.
 
 ## [1.1.0] - 2026-12-10
 
+Archived at Zenodo, DOI 10.5281/zenodo.25065170. Available from PyPI (`pip install colonycounter`).
+
 ### Added
 - `validation/`: protocol, blinded scoring-sheet generator and agreement analysis (Lin's CCC, Bland-Altman limits, ICC between raters) for comparing the software with manual counts.
 - `codemeta.json` (CodeMeta 3.0) describing the software for Software Heritage and other aggregators.

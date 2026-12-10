@@ -25,6 +25,9 @@ identifiers:
     value: 10.5281/zenodo.23780010
     description: Concept DOI, resolves to the latest archived version
   - type: doi
+    value: 10.5281/zenodo.25065170
+    description: Version 1.1.0
+  - type: doi
     value: 10.5281/zenodo.23780011
     description: Version 1.0.0
   - type: url
