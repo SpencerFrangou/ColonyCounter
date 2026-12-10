@@ -8,7 +8,7 @@ input format or the command line.
 
 ## [Unreleased]
 
-Nothing yet.
+- CI: current GitHub Actions versions (checkout 7, setup-python 7, upload-artifact 7, download-artifact 8); macOS is tested on Python 3.13 only because GitHub's hosted macOS runners are capacity-limited.
 
 ## [1.1.0] - 2026-12-10
 
